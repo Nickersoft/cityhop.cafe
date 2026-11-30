@@ -6,7 +6,7 @@ export const rnb = createGenre({
 	stations: {
 		korean: {
 			displayName: 'Korean Indie/R&B/Hip-Hop Radio',
-			trackID: 'lavDCSxRCu8',
+			trackID: 'O52nlo35GRs',
 			name: '24/7 이곳이 바로 힙스터 성지 😎 kozypop radio, k-pop, krnb, indie',
 			live: true
 		},

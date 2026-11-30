@@ -6,6 +6,7 @@
 		".": "./src/index.ts"
 	},
 	"devDependencies": {
+		"vite": "catalog:",
 		"vite-plus": "catalog:"
 	}
 }

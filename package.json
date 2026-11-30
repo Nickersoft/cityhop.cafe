@@ -8,10 +8,10 @@
 		"app"
 	],
 	"devDependencies": {
-		"@types/bun": "^1.4.4",
-		"@types/node": "^26.6.5",
+		"@types/bun": "^1.4.5",
+		"@types/node": "^26.6.11",
 		"@typescript/native-preview": "^7.0.0-dev.20260707.2",
-		"knip": "^6.42.1",
+		"knip": "^6.49.0",
 		"typescript": "catalog:",
 		"vite": "catalog:",
 		"vite-plus": "catalog:"
@@ -24,9 +24,9 @@
 		}
 	},
 	"catalog": {
-		"vite": "npm:@voidzero-dev/vite-plus-core@1.4.0",
-		"vite-plus": "1.4.0",
-		"typescript": "^6"
+		"vite": "npm:@voidzero-dev/vite-plus-core@8.3.8000",
+		"vite-plus": "1.7.0",
+		"typescript": "^6.0.3"
 	},
 	"overrides": {
 		"vite": "catalog:"
