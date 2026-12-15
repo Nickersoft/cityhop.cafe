@@ -7,9 +7,9 @@ export const jazz = createGenre({
 	stations: {
 		relaxing: {
 			displayName: 'Relaxing Jazz Radio',
-			name: 'Warm Relaxing Jazz Music with Cozy Coffee Shop for Working, Studying, Sleeping',
-			trackID: 'fTb6yJ7AlT8',
-			live: true
+			name: 'Rainy Day Coffee Shop Vibe ☕🌧️ Warm Jazz Music, Fireplace Glow & Rainy City Street Ambience to Relax',
+			trackID: '4Xg_UyrmLCk',
+			live: false
 		},
 		coffee: {
 			displayName: 'Coffee Jazz Music Radio',
