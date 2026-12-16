@@ -1,20 +1,56 @@
 {
-	"name": "root",
+	"name": "cityhop.cafe",
 	"private": true,
-	"version": "0.0.0",
+	"version": "0.0.1",
 	"type": "module",
-	"workspaces": [
-		"packages/*",
-		"app"
-	],
+	"scripts": {
+		"dev": "vp dev",
+		"build": "vp build",
+		"preview": "vp preview",
+		"prepare": "vp config && svelte-kit sync"
+	},
 	"devDependencies": {
+		"@iconify-json/ph": "^1.2.2",
+		"@iconify-json/simple-icons": "^1.2.107",
+		"@playwright/test": "^1.66.0",
+		"@sveltejs/adapter-vercel": "^7.0.5",
+		"@sveltejs/kit": "^3.5.3",
+		"@sveltejs/vite-plugin-svelte": "^7.3.3",
+		"@tailwindcss/vite": "^4.3.5",
 		"@types/bun": "^1.4.5",
 		"@types/node": "^26.6.12",
 		"@typescript/native-preview": "^7.0.0-dev.20260707.2",
 		"knip": "^6.56.0",
-		"typescript": "catalog:",
-		"vite": "catalog:",
-		"vite-plus": "catalog:"
+		"svelte": "^5.61.1",
+		"svelte-check": "^4.8.1",
+		"tailwindcss": "^4.3.5",
+		"typescript": "^6.0.3",
+		"unplugin-icons": "^24.0.1",
+		"vite": "npm:@voidzero-dev/vite-plus-core@8.4.2000",
+		"vite-plus": "1.10.0"
+	},
+	"dependencies": {
+		"@fontsource-variable/inter": "^5.3.2",
+		"@videojs/html": "10.9.0",
+		"@videojs/youtube-video": "10.9.0",
+		"bits-ui": "^2.24.1",
+		"class-variance-authority": "^0.7.1",
+		"clsx": "^2.1.1",
+		"country-flag-icons": "^1.6.20",
+		"country-to-iso": "^1.6.3",
+		"dayjs": "^1.11.23",
+		"es-toolkit": "^1.54.0",
+		"fuzzysort": "^4.0.2",
+		"nanoid": "^6.0.2",
+		"posthog-js": "^1.462.0",
+		"posthog-node": "^6.10.0",
+		"svelte-meta-tags": "^5.0.3",
+		"svelte-persisted-state": "^1.4.1",
+		"svelte-sonner": "^1.2.3",
+		"tailwind-merge": "^3.7.3",
+		"tw-animate-css": "^1.5.0",
+		"vaul-svelte": "0.3.2",
+		"zod": "^4.6.7"
 	},
 	"devEngines": {
 		"packageManager": {
@@ -23,15 +59,23 @@
 			"onFail": "download"
 		}
 	},
-	"catalog": {
-		"vite": "npm:@voidzero-dev/vite-plus-core@8.4.2000",
-		"vite-plus": "1.10.0",
-		"typescript": "^6.0.3"
-	},
 	"overrides": {
-		"vite": "catalog:"
+		"vite": "npm:@voidzero-dev/vite-plus-core@8.4.2000"
 	},
-	"scripts": {
-		"prepare": "vp config"
+	"imports": {
+		"#lib": "./src/lib/index.js",
+		"#lib/*": "./src/lib/*",
+		"#lib/remote/*.remote": "./src/lib/remote/*.remote.ts",
+		"#actions/*": "./src/actions/*",
+		"#components/ui": "./src/components/ui/index.ts",
+		"#components/controls": "./src/components/controls/index.ts",
+		"#components/modals": "./src/components/modals/index.ts",
+		"#components/*": "./src/components/*",
+		"#styles/*": "./src/styles/*",
+		"#server/data": "./src/server/data/index.ts",
+		"#server/data/scenes": "./src/server/data/scenes/index.ts",
+		"#server/data/stations": "./src/server/data/stations/index.ts",
+		"#server/schema": "./src/server/schema/index.ts",
+		"#server/*": "./src/server/*"
 	}
 }

@@ -8,10 +8,10 @@ type PlayerEvents = NonNullable<PlayerOptions['events']>;
 export type Slot = 'video' | 'audio';
 
 /** What a fake player does when `playVideo()` is called. */
-export type PlayBehavior = 'play' | 'buffer' | 'none';
+type PlayBehavior = 'play' | 'buffer' | 'none';
 
 /** A source the fake player was asked to show, either through the embed URL or a cue/load call. */
-export interface SourceRecord {
+interface SourceRecord {
 	player: string;
 	instance: number;
 	via: 'embed' | 'cue' | 'load';
@@ -21,7 +21,7 @@ export interface SourceRecord {
 }
 
 /** A recorded call on a fake player. */
-export interface CallRecord {
+interface CallRecord {
 	player: string;
 	instance: number;
 	method: string;
