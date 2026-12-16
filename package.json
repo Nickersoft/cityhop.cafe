@@ -64,7 +64,7 @@
 	},
 	"imports": {
 		"#lib": "./src/lib/index.js",
-		"#lib/*": "./src/lib/*",
+		"#lib/*.js": "./src/lib/*.ts",
 		"#lib/remote/*.remote": "./src/lib/remote/*.remote.ts",
 		"#actions/*": "./src/actions/*",
 		"#components/ui": "./src/components/ui/index.ts",
