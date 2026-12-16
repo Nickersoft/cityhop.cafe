@@ -7,10 +7,9 @@ export default createCountry({
 		{
 			name: 'Rio de Janeiro',
 			type: SceneTypes.walk,
-			videoID: 'U4fLcsItJqI',
-			tags: [Tags.evening, Tags.day],
-			length: 1800,
-			offset: { start: 30 }
+			videoID: 'm4pT1j2-c-s',
+			tags: [Tags.day],
+			offset: { start: 140 }
 		}
 	]
 });

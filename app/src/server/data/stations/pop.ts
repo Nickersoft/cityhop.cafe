@@ -6,8 +6,8 @@ export const pop = createGenre({
 	stations: {
 		spanish: {
 			displayName: 'Spanish Hits Radio',
-			name: 'Fiesta Latina Mix 2024 - Maluma, Shakira, Daddy Yankee, Wisin, Nicky Jam - Pop Latino Reggaeton',
-			trackID: 'dE4xDQbS-9c',
+			name: 'Fiesta Latina Mix 2026 | The Best Latin Party Hits PT.2 | KARYO & LOVUMBA LIVESET',
+			trackID: 'WZcLWx4fhKs',
 			live: true
 		},
 		oldies: {
@@ -18,8 +18,8 @@ export const pop = createGenre({
 		},
 		cityPop: {
 			displayName: 'Japanese City Pop Mix',
-			name: 'warm nights in tokyo [ city pop シティ・ポップ ]',
-			trackID: 'UaIjnejqfJg',
+			name: 'warm nights in tokyo【 city pop シティ・ポップ 2026年 復活版 】',
+			trackID: 'TuSucmCpV5U',
 			live: false
 		},
 		hits: {

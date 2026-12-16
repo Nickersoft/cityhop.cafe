@@ -6,9 +6,9 @@ export const classical = createGenre({
 	stations: {
 		baroque: {
 			name: 'Baroque Classical Radio',
-			displayName: 'Baroque Classical Radio',
-			trackID: '2gO1v2GPMFk',
-			live: true
+			displayName: 'Baroque Music for Studying & Brain Power',
+			trackID: 'UFXhwgY7mug',
+			live: false
 		},
 		chinese: {
 			displayName: 'Classical Chinese Radio',

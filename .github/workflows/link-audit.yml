@@ -8,7 +8,7 @@ on:
     branches: [main, develop]
     paths:
       - 'app/src/server/data/**'
-      - 'app/e2e/deadlinks.spec.ts'
+      - 'app/src/e2e/deadlinks.spec.ts'
       - 'app/playwright.config.ts'
       - 'app/mise.toml'
       - 'mise.toml'
@@ -19,7 +19,7 @@ on:
     branches: [main]
     paths:
       - 'app/src/server/data/**'
-      - 'app/e2e/deadlinks.spec.ts'
+      - 'app/src/e2e/deadlinks.spec.ts'
       - 'app/playwright.config.ts'
       - 'app/mise.toml'
       - 'mise.toml'

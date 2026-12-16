@@ -27,9 +27,9 @@ export const electronic = createGenre({
 			hidden: true
 		},
 		vaporfunk: {
-			displayName: 'VaporFunk Station: Vaporwave Radio',
-			name: 'VaporFunk Station 📼 | 24/7 Vaporwave Radio',
-			trackID: 'zcmN2P9JlSQ',
+			displayName: 'Vaporwave Radio 24/7',
+			name: 'AESTHETIC FM | Vaporwave Radio • Synthwave • Retro • Ambient • Live 24/7 🎧',
+			trackID: '_anC_sQf-kQ',
 			live: true
 		},
 		chillsynth: {
