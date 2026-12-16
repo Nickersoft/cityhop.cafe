@@ -7,24 +7,20 @@ on:
   push:
     branches: [main, develop]
     paths:
-      - 'app/src/server/data/**'
-      - 'app/src/e2e/deadlinks.spec.ts'
-      - 'app/playwright.config.ts'
-      - 'app/mise.toml'
+      - 'src/server/data/**'
+      - 'src/e2e/deadlinks.spec.ts'
+      - 'playwright.config.ts'
       - 'mise.toml'
       - 'package.json'
-      - 'app/package.json'
       - 'bun.lock'
   pull_request:
     branches: [main]
     paths:
-      - 'app/src/server/data/**'
-      - 'app/src/e2e/deadlinks.spec.ts'
-      - 'app/playwright.config.ts'
-      - 'app/mise.toml'
+      - 'src/server/data/**'
+      - 'src/e2e/deadlinks.spec.ts'
+      - 'playwright.config.ts'
       - 'mise.toml'
       - 'package.json'
-      - 'app/package.json'
       - 'bun.lock'
 
 jobs:
@@ -38,10 +34,10 @@ jobs:
         uses: jdx/mise-action@v5
 
       - name: Install dependencies
-        run: mise run //app:ci:install
+        run: mise run ci:install
 
       - name: Run link audit
-        run: mise run //app:test:links
+        run: mise run test:links
 
       - name: Upload Playwright Report
         uses: actions/upload-artifact@v7

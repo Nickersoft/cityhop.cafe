@@ -35,6 +35,8 @@ Status values: TODO, IN PROGRESS, DONE, BLOCKED (reason), REJECTED (reason).
 - This pass changes plan documents only. Do not interpret TODO as a completed migration.
 - Plan 002 was executed on 2026-12-16; results, deviations and unverified checks are in
   [002-videojs-validation.md](002-videojs-validation.md).
+- After plan 002, the repository was flattened from a Bun workspace into a single package:
+  paths written as `app/...` in the plan 002 documents now live at the repository root.
 
 ## Approaches considered and rejected
 
