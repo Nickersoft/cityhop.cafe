@@ -12,4 +12,4 @@ export { default as Stack } from './stack.svelte';
 export { default as Toaster, toast } from './toaster.svelte';
 export { default as Tooltip } from './tooltip.svelte';
 export { default as Typography, typographyVariants } from './typography.svelte';
-export { default as YouTube } from './youtube.svelte';
+export { default as YouTube, type YouTubeMediaEvent } from './youtube.svelte';

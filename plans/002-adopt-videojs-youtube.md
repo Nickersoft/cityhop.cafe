@@ -18,7 +18,7 @@
 - **Depends on:** none; characterization and baseline checks are internal prerequisites
 - **Category:** migration
 - **Planned at:** commit `976ec6f`, 2026-12-16
-- **Status:** TODO
+- **Status:** BLOCKED (verification only: the two real-YouTube smoke tests and device checks need YouTube network access; all other gates pass — see `002-videojs-validation.md`)
 - **Confidence:** HIGH in the maintenance issue and published API differences;
   runtime parity remains an execution gate
 
@@ -407,16 +407,16 @@ Tests must not replace the adapter or bypass the production integration componen
 
 ## Done criteria
 
-- [ ] Matching Video.js versions are locked; only the YouTube element entry point is imported.
-- [ ] Existing behaviours and the acceptance matrix pass through the real adapter.
-- [ ] Both player instances survive source swaps with no unexpected recreation.
-- [ ] No private `infoDelivery` consumer or old local `youtube` dependency remains.
-- [ ] Server URL/thumbnail helper contracts and stored preference format are unchanged.
-- [ ] `vp check`, app checks, final unit suite, browser suite, build, and `git diff --check` exit 0.
-- [ ] Existing warnings are reported; no new touched-file/Tailwind warnings remain.
-- [ ] Baseline/final client size and browser/device validation limits are recorded.
-- [ ] Complete resulting code reviewed for maintainability; modified files stay in scope.
-- [ ] `plans/README.md` status and execution evidence reflect actual results.
+- [x] Matching Video.js versions are locked; only the YouTube element entry point is imported.
+- [ ] Existing behaviours and the acceptance matrix pass through the real adapter. _(All deterministic rows pass; the two real-YouTube smoke tests were not runnable in the execution sandbox.)_
+- [x] Both player instances survive source swaps with no unexpected recreation.
+- [x] No private `infoDelivery` consumer or old local `youtube` dependency remains.
+- [x] Server URL/thumbnail helper contracts and stored preference format are unchanged.
+- [ ] `vp check`, app checks, final unit suite, browser suite, build, and `git diff --check` exit 0. _(All exit 0 except the browser suite's two real-YouTube smoke tests, which need YouTube network access.)_
+- [ ] Existing warnings are reported; no new touched-file/Tailwind warnings remain. _(No new lint/Svelte warnings; Tailwind language server diagnostics could not be collected.)_
+- [x] Baseline/final client size and browser/device validation limits are recorded.
+- [x] Complete resulting code reviewed for maintainability; modified files stay in scope.
+- [x] `plans/README.md` status and execution evidence reflect actual results.
 
 ## STOP conditions
 

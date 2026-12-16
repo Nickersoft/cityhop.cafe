@@ -6,9 +6,9 @@ Executors must read the plan, honour its STOP conditions, and record actual vali
 
 ## Execution order and status
 
-| Plan                                | Title                                               | Priority | Effort | Depends on                                      | Status |
-| ----------------------------------- | --------------------------------------------------- | -------- | ------ | ----------------------------------------------- | ------ |
-| [002](002-adopt-videojs-youtube.md) | Replace the custom YouTube package with Video.js 10 | P2       | M      | None; baseline and characterization gates first | TODO   |
+| Plan                                | Title                                               | Priority | Effort | Depends on                                      | Status                                                                                                                                         |
+| ----------------------------------- | --------------------------------------------------- | -------- | ------ | ----------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------- |
+| [002](002-adopt-videojs-youtube.md) | Replace the custom YouTube package with Video.js 10 | P2       | M      | None; baseline and characterization gates first | BLOCKED (real-YouTube smoke and device checks need YouTube network access; implementation complete, see [evidence](002-videojs-validation.md)) |
 
 Status values: TODO, IN PROGRESS, DONE, BLOCKED (reason), REJECTED (reason).
 
@@ -33,6 +33,8 @@ Status values: TODO, IN PROGRESS, DONE, BLOCKED (reason), REJECTED (reason).
   adapter behaviour were investigated. No broad security, performance, catalog,
   deployment, or product-direction audit was performed.
 - This pass changes plan documents only. Do not interpret TODO as a completed migration.
+- Plan 002 was executed on 2026-12-16; results, deviations and unverified checks are in
+  [002-videojs-validation.md](002-videojs-validation.md).
 
 ## Approaches considered and rejected
 
