@@ -18,20 +18,6 @@ export enum SceneTypes {
 	boat = 'boat'
 }
 
-/**
- * Expose PlayerState constants for convenience. These constants can also be
- * accessed through the global YT object after the YouTube IFrame API is instantiated.
- * https://developers.google.com/youtube/iframe_api_reference#onStateChange
- */
-export enum PlayerState {
-	// UNSTARTED = -1,
-	ENDED = 0,
-	PLAYING = 1,
-	PAUSED = 2
-	// BUFFERING = 3,
-	// CUED = 5
-}
-
 export enum Hotkeys {
 	RANDOM_SCENE = 'k',
 	RANDOM_STATION = 'm',
